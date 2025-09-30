@@ -1,4 +1,5 @@
 //Abstract class basically says , I'm not goona implement it , but someone do this implementation
+//they can have normal method also
 abstract class TakePhoto{
   constructor(
     public cameraMode:string,
